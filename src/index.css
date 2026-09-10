@@ -75,19 +75,26 @@ body {
 }
 
 .rgb-background {
-  position: fixed;
-  inset: 0;
-  z-index: -10;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 15% 25%, rgba(255, 0, 92, 0.40), transparent 28%),
-    radial-gradient(circle at 85% 20%, rgba(0, 140, 255, 0.40), transparent 30%),
-    radial-gradient(circle at 70% 80%, rgba(150, 0, 255, 0.38), transparent 30%),
-    radial-gradient(circle at 20% 80%, rgba(0, 255, 210, 0.30), transparent 28%),
-    #05050a;
-  background-size: 140% 140%;
-  animation: none !important;
-  filter: none;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: -999 !important;
+  pointer-events: none !important;
+
+  background: linear-gradient(
+    120deg,
+    #05070a 0%,
+    #064b7a 14%,
+    #007f9e 28%,
+    #008f70 42%,
+    #4d9f3a 55%,
+    #6f4cc3 68%,
+    #3157c9 80%,
+    #7b4fcf 90%,
+    #05070a 100%
+  ) !important;
+
+  background-size: 350% 350% !important;
+  animation: websiteGradientFlow 12s ease-in-out infinite alternate !important;
 }
 
 .rgb-background::after {
@@ -280,3 +287,73 @@ body {
     width: 210px;
   }
 }
+html,
+body,
+#root {
+  min-height: 100%;
+  background: transparent !important;
+}
+
+body {
+  background-color: #05070a !important;
+}
+
+.rgb-background {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: -999 !important;
+  pointer-events: none !important;
+
+  background: linear-gradient(
+    120deg,
+    #05070a 0%,
+    #064b7a 14%,
+    #007f9e 28%,
+    #008f70 42%,
+    #4d9f3a 55%,
+    #6f4cc3 68%,
+    #3157c9 80%,
+    #7b4fcf 90%,
+    #05070a 100%
+  ) !important;
+
+  background-size: 350% 350% !important;
+  animation: websiteGradientFlow 12s ease-in-out infinite alternate !important;
+}
+
+.hero-section,
+.section,
+.look-at-patents,
+.look-at-projects,
+.look-at-skills,
+.look-at-achievements,
+.look-at-gallery,
+.look-at-contact,
+#particles {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+@keyframes websiteGradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  25% {
+    background-position: 50% 25%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  75% {
+    background-position: 50% 75%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
