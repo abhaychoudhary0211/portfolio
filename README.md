@@ -1,119 +1,32 @@
-# Abhay Choudhary - Portfolio Website
+# React + TypeScript + Vite
 
-A modern, responsive portfolio website showcasing my work, skills, and achievements. Built with HTML, CSS, and JavaScript.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## 🌟 Features
+Currently, two official plugins are available:
 
-- **Responsive Design**: Fully responsive layout that works on all devices
-- **Interactive UI**: Smooth animations and transitions
-- **Particle Background**: Dynamic particle effect background
-- **Mobile Navigation**: Hamburger menu for mobile devices
-- **Sections**:
-  - Home/Introduction
-  - Patents
-  - Projects (Software & Hardware)
-  - Skills
-  - Achievements
-  - Gallery
-  - Contact Information
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🛠️ Technologies Used
+## React Compiler
 
-- HTML5
-- CSS3
-- JavaScript
-- jQuery (for particle effects)
-- Font Awesome Icons
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 📱 Responsive Breakpoints
+## Expanding the Oxlint configuration
 
-- Desktop: > 768px
-- Tablet: ≤ 768px
-- Mobile: ≤ 480px
+If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
 
-## 🚀 Getting Started
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/abhaychoudhary0211/portfolio.git
-   ```
-
-2. Navigate to the project directory:
-   ```bash
-   cd portfolio
-   ```
-
-3. Open `index.html` in your web browser or use a local server.
-
-## 📁 Project Structure
-
-```
-portfolio/
-├── assets/
-│   ├── logo.png
-│   ├── patent1.png
-│   ├── patent2.png
-│   ├── birthday.png
-│   ├── drone.png
-│   ├── 2dplotter.png
-│   └── gallery images/
-├── css/
-│   └── style.css
-├── js/
-│   ├── jquery.particleground.js
-│   └── demo.js
-└── index.html
+```json
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc"],
+  "options": {
+    "typeAware": true
+  },
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/only-export-components": ["warn", { "allowConstantExport": true }]
+  }
+}
 ```
 
-## 🎨 Design Features
-
-- Modern and clean interface
-- Consistent color scheme
-- Smooth scrolling
-- Interactive hover effects
-- Responsive images and cards
-- Custom section headers with decorative lines
-- Loading screen animation
-
-## 📱 Mobile Features
-
-- Collapsible navigation menu
-- Optimized touch targets
-- Responsive grid layouts
-- Adjusted font sizes for readability
-- Touch-friendly hover states
-
-## 🔄 Recent Updates
-
-- Added responsive design for all screen sizes
-- Improved text alignment and spacing
-- Enhanced mobile navigation
-- Optimized image loading
-- Added loading screen animation
-- Updated content and sections
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👤 Author
-
-Abhay Choudhary
-- Email: abhaychoudhary888888@gmail.com
-- Phone: +91 6378464141
-- Location: Jaipur, Rajasthan, India
-
-## 🤝 Connect With Me
-
-- [GitHub](https://github.com/abhaychoudhary0211)
-- [LinkedIn](https://www.linkedin.com/in/abhay-choudhary-2b71b4295/)
-- [Facebook](https://www.facebook.com/share/16LVeKwYdp/)
-- [Discord](https://discord.gg/U7jfbFQ6CV)
-- [YouTube](https://youtube.com/@indian_esports_officials)
-- [Telegram](https://t.me/TITANSOFBGMI)
-
-## 📄 Copyright
-
-Copyright © 2025 Abhay Choudhary. All rights reserved.
-
-Made with ❤️ by Abhay Ghasal
+See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.

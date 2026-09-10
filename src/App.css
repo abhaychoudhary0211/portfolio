@@ -1,106 +1,10 @@
-* {
-  cursor: none !important;
-}
-
-.cursor {
-  pointer-events: none;
-}
-
-.cursor__ball {
-  position: fixed;
-  top: 0;
-  left: 0;
-  mix-blend-mode: difference;
-  z-index: 1000;
-}
-
-.cursor__ball circle {
-  fill: #f7f8fa;
-}
-
-/* For touch devices */
+﻿/* For touch devices */
 @media (hover: none) and (pointer: coarse) {
   .cursor {
     display: none;
   }
   * {
     cursor: auto !important;
-  }
-}
-
-/* Loading Screen Styles */
-.loading-screen {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: #000010;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 9999;
-  transition: opacity 0.5s ease-out;
-}
-
-.loading-screen.fade-out {
-  opacity: 0;
-  pointer-events: none;
-}
-
-.loader {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.loader-text {
-  display: flex;
-  gap: 10px;
-}
-
-.loader-text span {
-  --fill-duration: 1s;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 150px;
-  font-weight: 900;
-  text-transform: uppercase;
-  color: transparent;
-  position: relative;
-  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.2);
-}
-
-.loader-text span::before {
-  content: attr(data-text);
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 0;
-  height: 100%;
-  color: #ffffff;
-  -webkit-text-stroke: 0;
-  overflow: hidden;
-  animation: none;
-}
-
-.loader-text span.filling::before {
-  animation: fillLetter var(--fill-duration) cubic-bezier(0.77, 0, 0.18, 1) forwards;
-}
-
-@keyframes fillLetter {
-  0% {
-    width: 0;
-    filter: brightness(1);
-    text-shadow: none;
-  }
-  50% {
-    filter: brightness(2);
-    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
-  }
-  100% {
-    width: 100%;
-    filter: brightness(1);
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
   }
 }
 
@@ -1486,5 +1390,47 @@ p {
   color: #00ff00;
   text-decoration: none;
   transform: translateY(-2px);
+}
+
+
+
+html {
+  scroll-behavior: auto !important;
+}
+
+body {
+  overflow-x: hidden !important;
+}
+
+.rgb-background {
+  animation: none !important;
+  filter: none !important;
+  transform: none !important;
+  will-change: auto !important;
+}
+
+.navbar {
+  backdrop-filter: none !important;
+}
+
+.section,
+.hero-section,
+.look-at-patents,
+.look-at-skills,
+.look-at-achievements,
+.look-at-gallery,
+.look-at-contact {
+  backdrop-filter: none !important;
+}
+
+.project-image,
+.gallery-item img,
+.patent-image img {
+  transform: none !important;
+  will-change: auto !important;
+}
+
+* {
+  scroll-behavior: auto !important;
 }
 
